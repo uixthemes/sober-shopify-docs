@@ -1,48 +1,33 @@
 # Media
 
-The media settings allow you to customize the appearance and behavior of media elements such as images, videos, and audio files displayed throughout your store. This includes image settings, video settings, audio settings, and gallery options.
+These settings allow you to customize the appearance of media elements in your store, such as images and videos. In the **Media** section, you can control the border and shadow properties of media elements.
 
-### Image Settings
-- Image resizing options (width, height, scale)
-- Image compression quality
-- Image crop style (fit, fill, center)
-- Image border radius
-- Image shadow
-- Image hover effect (zoom, scale, none)
+> [!TIP|label:Steps|style:callout]
+> 1.  From your Shopify admin, go to **Online Store** > **Themes** and click **Customize** button next to the Sober theme.
+> 1.  Click **Theme Settings** icon (:gear:), and then open the **Media** section.
+> 1.  Customize the settings to match your preferences for border and shadow.
+> 1.  Click **Save**.
 
-### Video Settings
-- Video playback controls (show/hide controls)
-- Video autoplay options
-- Video loop setting
-- Video mute setting
-- Video aspect ratio
-- Custom video poster image
+![Media settings](_images/settings-media.png)
 
-### Audio Settings
-- Audio playback controls (show/hide controls)
-- Audio autoplay options
-- Audio loop setting
-- Audio volume control
-- Custom audio player styling
+### Border
 
-### Gallery Settings
-- Gallery layout (grid, carousel, slider)
-- Gallery item spacing
-- Gallery transition effects
-- Gallery navigation controls (arrows, dots)
-- Gallery autoplay options
-- Gallery speed setting
+These settings control the border appearance of media elements.
 
-### Upload Options
-- Maximum file size for uploads
-- Supported file formats
-- Image upload resizing
-- Video upload processing
-- Audio upload processing
+- **Thickness**: Use this slider to adjust the thickness of the border around media elements, in pixels (px). The default value is 0px (no border).
 
-### Other Settings
-- Media lazy loading
-- Media placeholder images
-- Custom CSS for media elements
-- Media focus states
-- Media transition effects
+- **Opacity**: Use this slider to adjust the opacity of the border. The value can range from 0% (fully transparent) to 100% (fully opaque).
+
+- **Corner radius**: Use this slider to adjust the corner radius of the border, creating rounded corners for media elements, in pixels (px). The value can range from 0px (square corners) to 40px.
+
+### Shadow
+
+These settings control the shadow effect applied to media elements.
+
+- **Opacity**: Use this slider to adjust the opacity of the shadow. The value can range from 0% (no shadow) to 100% (fully opaque shadow).
+
+- **Horizontal offset**: Use this slider to adjust the horizontal offset of the shadow, in pixels (px). Positive values move the shadow to the right, while negative values move it to the left. The value can range from -40px to 40px.
+
+- **Vertical offset**: Use this slider to adjust the vertical offset of the shadow, in pixels (px). Positive values move the shadow downwards, while negative values move it upwards. The value can range from -40px to 40px.
+
+- **Blur**: Use this slider to adjust the blur radius of the shadow, in pixels (px). Higher values create a softer, more diffused shadow, while lower values create a sharper shadow. The value can range from 0px (no blur) to 40px (maximum blur).
