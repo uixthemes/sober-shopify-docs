@@ -14,30 +14,18 @@ These settings allow you to customize the fonts used in your online store. In th
 
 These settings apply to all heading text on your store.
 
-**Font**
+- **Font**: Use this dropdown to select the font for your headings. The default font is **Century Gothic**.
 
-Use this dropdown to select the font for your headings. The default font is **Century Gothic**.
+- **Use custom font from theme**: Enable this setting to use the custom font provided by the theme for headings. By default, this setting is disabled and uses system fonts.
 
-**Use custom font from theme**
-
-Enable this setting to use the custom font provided by the theme for headings. By default, this setting is disabled and uses system fonts.
-
-**Font size scale**
-
-Use this slider to adjust the font size of your headings. The default value is **100%**.
+- **Font size scale**: Use this slider to adjust the font size of your headings. The default value is **100%**.
 
 ### Body
 
 These settings apply to all body text on your store.
 
-**Font**
+- **Font**: Use this dropdown to select the font for your body text. The default font is **Poppins**.
 
-Use this dropdown to select the font for your body text. The default font is **Poppins**.
+- **Use custom font from theme**: Enable this setting to use the custom font provided by the theme for body text. By default, this setting is disabled and uses system fonts.
 
-**Use custom font from theme**
-
-Enable this setting to use the custom font provided by the theme for body text. By default, this setting is disabled and uses system fonts.
-
-**Font size scale**
-
-Use this slider to adjust the font size of your body text. The default value is **100%**.
+- **Font size scale**: Use this slider to adjust the font size of your body text. The default value is **100%**.

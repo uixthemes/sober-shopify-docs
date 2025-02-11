@@ -14,22 +14,14 @@ These settings allow you to customize the layout of your online store. In the **
 
 These settings apply to the overall layout of your store.
 
-**Page width**
+- **Page width**: This setting controls the maximum width of the page content. Use the slider or input field to set the desired page width in pixels. The default value is **1200px**.
 
-This setting controls the maximum width of the page content. Use the slider or input field to set the desired page width in pixels. The default value is **1200px**.
-
-**Space between template sections**
-
-This setting controls the vertical space between different sections on your page templates. Use the slider or input field to set the space in pixels. The default value is **0px**.
+- **Space between template sections**: This setting controls the vertical space between different sections on your page templates. Use the slider or input field to set the space in pixels. The default value is **0px**.
 
 ### Grid
 
 These settings affect areas with multiple columns or rows, such as collections and featured products sections.
 
-**Horizontal space**
+- **Horizontal space**: This setting controls the horizontal spacing between columns in grid layouts. Use the slider or input field to set the horizontal space in pixels. The default value is **30px**.
 
-This setting controls the horizontal spacing between columns in grid layouts. Use the slider or input field to set the horizontal space in pixels. The default value is **30px**.
-
-**Vertical space**
-
-This setting controls the vertical spacing between rows in grid layouts. Use the slider or input field to set the vertical space in pixels. The default value is **40px**.
+- **Vertical space**: This setting controls the vertical spacing between rows in grid layouts. Use the slider or input field to set the vertical space in pixels. The default value is **40px**.
