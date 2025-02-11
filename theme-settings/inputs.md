@@ -1,56 +1,33 @@
 # Inputs
 
-The input settings allow you to customize the appearance and behavior of input fields used throughout your store. This includes input styles, colors, spacing, and hover effects.
+These settings allow you to customize the appearance of input fields in your online store, including borders and shadows. In the **Inputs** section, you can adjust the thickness, opacity, and corner radius of the border, as well as the opacity, horizontal offset, vertical offset, and blur of the shadow.
 
-### Input Style
-- Input border style (solid, dashed, dotted, none)
-- Input border width
-- Input border radius
-- Input box shadow
-- Input alignment (left, center, right)
+> [!TIP|label:Steps|style:callout]
+> 1.  From your Shopify admin, go to **Online Store** > **Themes** and click **Customize** button next to the Sober theme.
+> 1.  Click **Theme Settings** icon (:gear:), and then open the **Inputs** section.
+> 1.  Customize the border and shadow settings as desired.
+> 1.  Click **Save**.
 
-### Input Colors
-- Input background color
-- Input text color
-- Input border color
-- Input hover background color
-- Input hover text color
-- Input hover border color
-- Input focus background color
-- Input focus text color
-- Input focus border color
+![Input settings](_images/settings-inputs.png)
 
-### Spacing & Padding
-- Input padding (top, bottom, left, right)
-- Input margin (top, bottom, left, right)
-- Input spacing between multiple inputs
-- Input label spacing (above or below the input)
+### Border
 
-### Typography
-- Input font family
-- Input font size
-- Input font weight
-- Input text transform (uppercase, lowercase, etc.)
-- Input label font size
-- Input label font weight
+These settings control the appearance of the border around input fields.
 
-### Hover & Focus Effects
-- Input hover effect (none, fade, lift, sink)
-- Input hover animation duration
-- Input focus animation duration
-- Input focus ring color
-- Input focus ring width
+- **Thickness**: Use this slider to adjust the thickness of the input border in pixels. The default value is **2px**.
 
-### Mobile Specific
-- Mobile input padding
-- Mobile input font size
-- Mobile input spacing
-- Mobile input label font size
+- **Opacity**: Use this slider to adjust the opacity of the input border as a percentage. The default value is **15%**.
 
-### Other Settings
-- Input placeholder text color
-- Input placeholder text font weight
-- Input error state (background color, text color, border color)
-- Input success state (background color, text color, border color)
-- Input icon placement (if applicable)
-- Input icon size (if applicable)
+- **Corner radius**: Use this slider to adjust the corner radius of the input border in pixels. A value of **0px** will result in square corners. The default value is **0px**.
+
+### Shadow
+
+These settings control the appearance of the shadow applied to input fields.
+
+- **Opacity**: Use this slider to adjust the opacity of the input shadow as a percentage. The default value is **0%** (no shadow).
+
+- **Horizontal offset**: Use this slider to adjust the horizontal offset of the input shadow in pixels. A positive value will move the shadow to the right, and a negative value will move it to the left. The default value is **0px**.
+
+- **Vertical offset**: Use this slider to adjust the vertical offset of the input shadow in pixels. A positive value will move the shadow downwards, and a negative value will move it upwards. The default value is **4px**.
+
+- **Blur**: Use this slider to adjust the blur radius of the input shadow in pixels. A higher value will create a more blurred shadow effect. The default value is **5px**.
