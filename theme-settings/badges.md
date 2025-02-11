@@ -1,80 +1,51 @@
 # Badges
 
-Badges are small graphical elements used to highlight important information such as sales, new arrivals, stock status, and more. You can customize the appearance and behavior of badges throughout your store.
+These settings allow you to customize the badges used in your online store. In the **Badges** section, you can control the settings for predefined badges (New, Sale, Sold out) and custom badges.
 
-### Badge Types
-- Product badge
-- Collection badge
-- Sale badge
-- New arrival badge
-- Stock status badge
-- Custom badge
+> [!TIP|label:Steps|style:callout]
+> 1.  From your Shopify admin, go to **Online Store** > **Themes** and click **Customize** button next to the Sober theme.
+> 1.  Click **Theme Settings** icon (:gear:), and then open the **Badges** section.
+> 1.  Customize the settings for predefined badges and custom badges.
+> 1.  Click **Save**.
 
-### Badge Settings
-- Enable/disable badges globally
-- Choose badge types to display
-- Set priority for multiple badges
+![Badges settings](_images/settings-badges.png)
 
-### Product Badge
-- Show/hide product badges
-- Badge position (corner, above, below)
-- Badge alignment (left, center, right)
-- Badge offset from product image
+### New
 
-### Collection Badge
-- Show/hide collection badges
-- Badge position (corner, above, below)
-- Badge alignment (left, center, right)
-- Badge offset from collection image
+These settings apply to the "New" product badge on your store.
 
-### Sale Badge
-- Show/hide sale badges
-- Sale badge text ("Sale", "On Sale", etc.)
-- Sale badge font size
-- Sale badge font color
-- Sale badge background color
+- **Enable new product badge**: Enable this setting to display the "New" badge on new products.
 
-### New Arrival Badge
-- Show/hide new arrival badges
-- New arrival badge text ("New", "New Arrival", etc.)
-- New arrival badge font size
-- New arrival badge font color
-- New arrival badge background color
+- **New product badge period (days)**:  Use this setting to define the number of days a product is considered "new" and the "New" badge is displayed. The default value is **10 days**.
 
-### Stock Status Badge
-- Show/hide stock status badges
-- Stock status badge text ("In Stock", "Out of Stock", etc.)
-- Stock status badge font size
-- Stock status badge font color
-- Stock status badge background color
+- **New badge color scheme**: Use this dropdown to select the color scheme for the "New" badge.
 
-### Custom Badge
-- Custom badge text
-- Custom badge font size
-- Custom badge font color
-- Custom badge background color
-- Custom badge border radius
-- Custom badge padding
+### Sale
 
-### Badge Positioning
-- Corner positioning options (top-left, top-right, bottom-left, bottom-right)
-- Offset from image edges
-- Alignment relative to image
+These settings apply to the "Sale" product badge on your store.
 
-### Badge Styling
-- Font family
-- Font size
-- Font weight
-- Text color
-- Background color
-- Border color
-- Border width
-- Border radius
-- Box shadow
+- **Enable sale product badge**: Enable this setting to display the "Sale" badge on products that are on sale.
 
-### Other Settings
-- Badge animation (none, fade-in, slide-in)
-- Badge transition effects
-- Custom CSS for badges
-- Badge mobile-specific settings
-- Badge hover effects
+- **Sale badge color scheme**: Use this dropdown to select the color scheme for the "Sale" badge.
+
+### Sold out
+
+These settings apply to the "Sold out" product badge on your store.
+
+- **Enable sold out product badge**: Enable this setting to display the "Sold out" badge on products that are sold out.
+
+- **Sold out badge color scheme**: Use this dropdown to select the color scheme for the "Sold out" badge.
+
+### Custom badge
+
+These settings apply to the custom product badges on your store. You can create custom badges based on product tags.
+
+- **Custom tags**: Define custom tags and their corresponding colors to display custom badges on products. Enter tags in the format `tag_name: color_code`.
+
+    - **Tag name**: Enter the tag name that you want to use for the custom badge. For example, if you enter `hot`, then you need to add the tag `hot` to the products that you want to display the "hot" badge.
+    - **Color code**: Enter the color code for the badge. You can use HEX color codes (e.g. `#ff6962`) or color names (e.g. `red`).
+    For example, if you define `hot: #ff6962`, and a product has the tag `hot`, the "hot" badge with color `#ff6962` will be displayed on the product image.
+
+	You can add multiple custom badges, each on a new line. When you configure custom tags here, you need to go to the product page and add the corresponding tags to the product.
+
+- **Hide product badge tags from the tag list**: Enable this setting to hide the tags that are used for product badges from displaying in the product tag list on the storefront.  When enabled, it ensures that only tags intended for customer-facing navigation and filtering are visible, while tags used exclusively for badges remain hidden. This helps maintain a cleaner and more user-friendly tag list for customers.
