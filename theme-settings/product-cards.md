@@ -1,54 +1,47 @@
-# Product Cards
+# Product cards
 
-The product cards settings allow you to customize the appearance and behavior of product cards displayed in collections, search results, and other product listings. This includes card layout, image settings, product information, colors, and hover effects.
+These settings allow you to customize the appearance of product cards in your online store. In the **Product cards** section, you can control the image hover effect, image ratio, button style, text alignment, and visibility of quick add button, quick view button, wishlist button, vendor, and product rating.
 
-### Card Layout
-- Card grid layout (number of columns)
-- Card spacing (horizontal and vertical spacing between cards)
-- Card alignment (left, center, right)
-- Card width (fixed or fluid)
-- Card height (fixed or fluid)
+> [!TIP|label:Steps|style:callout]
+> 1.  From your Shopify admin, go to **Online Store** > **Themes** and click **Customize** button next to the Sober theme.
+> 1.  Click **Theme Settings** icon (:gear:), and then open the **Product cards** section.
+> 1.  Customize the settings for product cards.
+> 1.  Click **Save**.
 
-### Image Settings
-- Product image aspect ratio
-- Image crop style (fit, fill, center)
-- Image border radius
-- Image shadow
-- Image hover effect (zoom, scale, none)
+![Product cards settings](_images/settings-product-cards.png)
 
-### Product Information
-- Product title font size and weight
-- Product price font size and weight
-- Product description text
-- Star rating display
-- Stock status display
-- "Add to cart" button placement and style
+### Product cards
 
-### Colors
-- Card background color
-- Card text color
-- Card border color
-- Card hover background color
-- Card hover text color
-- Card border hover color
+These settings apply to the product cards displayed in your store.
 
-### Hover Effects
-- Card hover effect (none, fade, lift, sink)
-- Card hover animation duration
-- Card hover scale effect
-- Card hover shadow intensity
+- **Image hover**: Use this dropdown to select the hover effect for product images.
+Options are:
+    - **Default**: no image animation on hover
+    - **Fade**: fade to the secondary image on hover
+    - **Slideshow**: display the product images in the card as a slideshow
+    - **Zoom**: zoom in the product image on hover
 
-### Mobile Specific
-- Mobile card grid layout (number of columns)
-- Mobile card spacing
-- Mobile card width
-- Mobile card height
-- Mobile image aspect ratio
+- **Image ratio**: Use this dropdown to select the aspect ratio for product images. Options are:
+    - **Adapt to image**: Remain the original product image ratio
+    - **Portrait**: Displays images in a portrait aspect ratio.
+    - **Square**: Displays images in a square aspect ratio.
 
-### Other Settings
-- Card shadow
-- Card transition effects
-- Card focus states
-- Product image lazy loading
-- Product image placeholder
-- Custom CSS for product cards
+- **Button style**: Select the style for the buttons on product cards. Options are:
+    - **Solid**: Displays solid buttons.
+    - **Circle**: Displays circular buttons.
+    - **Underline**: Displays underlined buttons.
+
+- **Text alignment**: Select the text alignment for product card text. Options are:
+    - **Left**: Aligns text to the left.
+    - **Center**: Aligns text to the center.
+    - **Right**: Aligns text to the right.
+
+- **Show quick add button**: Enable this setting to display the quick add button on product cards.
+
+- **Show quick view button**: Enable this setting to display the quick view button on product cards.
+
+- **Show wishlist button**: Enable this setting to display the wishlist button on product cards.
+
+- **Show vendor**: Enable this setting to display the vendor name on product cards.
+
+- **Show product rating**: Enable this setting to display the product rating on product cards. To display a rating, you will need to install a product rating app for your store.
