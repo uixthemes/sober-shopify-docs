@@ -1,28 +1,43 @@
 # Typography
 
-Typography settings allow you to control the font styles and sizes used throughout your store. This includes settings for headings, body text, and other text elements.
+These settings allow you to customize the fonts used in your online store. In the **Typography** section, you can control the font family, font size for headings and body text.
 
-### Font Families
-- Heading font family
-- Body font family
+> [!TIP|label:Steps|style:callout]
+> 1.  From your Shopify admin, go to **Online Store** > **Themes** and click **Customize** button next to the Sober theme.
+> 1.  Click **Theme Settings** icon (:gear:), and then open the **Typography** section.
+> 1.  Pick the font for Headings and Body and adjust the font properties.
+> 1.  Click **Save**.
 
-### Font Sizes
-- Heading font sizes (H1, H2, H3, etc.)
-- Body font size
+![Typography settings](_images/settings-typography.png)
 
-### Line Heights
-- Line height for headings
-- Line height for body text
+### Headings
 
-### Letter Spacing
-- Letter spacing for headings
-- Letter spacing for body text
+These settings apply to all heading text on your store.
 
-### Font Weights
-- Font weight for headings
-- Font weight for body text
+**Font**
 
-### Other Settings
-- Text alignment
-- Text transform (uppercase, lowercase, etc.)
-- Text decoration (underline, etc.)
+Use this dropdown to select the font for your headings. The default font is **Century Gothic**.
+
+**Use custom font from theme**
+
+Enable this setting to use the custom font provided by the theme for headings. By default, this setting is disabled and uses system fonts.
+
+**Font size scale**
+
+Use this slider to adjust the font size of your headings. The default value is **100%**.
+
+### Body
+
+These settings apply to all body text on your store.
+
+**Font**
+
+Use this dropdown to select the font for your body text. The default font is **Poppins**.
+
+**Use custom font from theme**
+
+Enable this setting to use the custom font provided by the theme for body text. By default, this setting is disabled and uses system fonts.
+
+**Font size scale**
+
+Use this slider to adjust the font size of your body text. The default value is **100%**.

@@ -2,6 +2,12 @@
 
 This section allows you to customize the logo of your Shopify store.
 
+> [!TIP|label:Steps|style:callout]
+> 1.  From your Shopify admin, go to **Online Store** > **Themes** and click **Customize** button next to the Sober theme.
+> 1.  Click **Theme Settings** icon (:gear:), and then open the **Logo** section.
+> 1.  Upload your logo images and favicon imange.
+> 1.  Click **Save**.
+
 ![Logo settings](_images/settings-logo.png)
 
 - **Logo**: Upload your main logo image here. This logo will be displayed in the header of your website. We recommend using an SVG file for the best quality and scalability.
