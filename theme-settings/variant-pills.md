@@ -1,52 +1,33 @@
-# Variant Pills
+# Variant pills
 
-The variant pills settings allow you to customize the appearance and behavior of variant pills used for product options like size, color, and material. This includes pill styles, colors, spacing, and hover effects.
+These settings allow you to customize the appearance of variant pills displayed on your product pages.
 
-### Pill Style
-- Pill shape (square, rounded, circular)
-- Pill size (small, medium, large)
-- Pill alignment (left, center, right)
+> [!TIP|label:Steps|style:callout]
+> 1.  From your Shopify admin, go to **Online Store** > **Themes** and click **Customize** button next to the Sober theme.
+> 1.  Click **Theme Settings** icon (:gear:), and then open the **Variant pills** section.
+> 1.  Customize the variant pills settings.
+> 1.  Click **Save**.
 
-### Pill Colors
-- Pill background color
-- Pill text color
-- Pill border color
-- Pill hover background color
-- Pill hover text color
-- Pill active background color
-- Pill active text color
+![Variant pills settings](_images/settings-variant-pills.png)
 
-### Spacing & Padding
-- Pill padding (top, bottom, left, right)
-- Spacing between multiple pills
-- Pill border width
-- Pill border radius
+### Border
 
-### Typography
-- Pill font family
-- Pill font size
-- Pill font weight
-- Pill text transform (uppercase, lowercase, etc.)
+These settings control the border of the variant pills.
 
-### Hover Effects
-- Pill hover effect (none, fade, lift, sink)
-- Pill hover animation duration
-- Pill hover scale effect
+- **Thickness**: Use this slider to adjust the thickness of the border in pixels. The default value is **2px**.
 
-### Active State
-- Active pill background color
-- Active pill text color
-- Active pill border color
-- Active pill shadow
+- **Opacity**: Use this slider to adjust the opacity of the border as a percentage. The default value is **10%**.
 
-### Mobile Specific
-- Mobile pill padding
-- Mobile pill font size
-- Mobile pill spacing
+- **Corner radius**: Use this slider to adjust the corner radius of the border in pixels. The default value is **40px**.
 
-### Other Settings
-- Pill shadow
-- Pill transition effects
-- Pill focus states
-- Pill icon placement (if applicable)
-- Pill icon size (if applicable)
+### Shadow
+
+These settings control the shadow of the variant pills.
+
+- **Opacity**: Use this slider to adjust the opacity of the shadow as a percentage. The default value is **0%**.
+
+- **Horizontal offset**: Use this slider to adjust the horizontal offset of the shadow in pixels. The default value is **2px**.
+
+- **Vertical offset**: Use this slider to adjust the vertical offset of the shadow in pixels. The default value is **2px**.
+
+- **Blur**: Use this slider to adjust the blur radius of the shadow in pixels. The default value is **5px**.
