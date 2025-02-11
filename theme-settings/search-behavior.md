@@ -1,54 +1,23 @@
-# Search Behavior
+# Search behavior
 
-Configure your store's search behavior to optimize how customers find products and content.
+These settings allow you to customize the search behavior in your online store. In the **Search behavior** section, you can control search suggestions, product vendor and price visibility in search results.
 
-### Search Behavior
-- Enable/disable search functionality
-- Set default search scope (products, articles, pages)
-- Configure search suggestions
-- Enable/disable autocomplete
-- Set search results page layout
+> [!TIP|label:Steps|style:callout]
+> 1.  From your Shopify admin, go to **Online Store** > **Themes** and click **Customize** button next to the Sober theme.
+> 1.  Click **Theme Settings** icon (:gear:), and then open the **Search behavior** section.
+> 1.  Configure the search behavior settings.
+> 1.  Click **Save**.
 
-### Search Settings
-- Search results per page
-- Default sorting options (price, relevance, etc.)
-- Show/hide out-of-stock products
-- Include/exclude specific collections
-- Search term minimum length
+![Search behavior settings](_images/settings-search-behavior.png)
 
-### Search Filters
-- Price range
-- Brand
-- Category
-- Size
-- Color
-- Rating
-- Custom filters
+### Search suggestions
 
-### Search Results
-- Product card layout
-- Show/hide quick view
-- Add to cart button visibility
-- Compare button visibility
-- Wishlist button visibility
-- Product image size and quality
+These settings apply to the search suggestions feature in your store. Search suggestions, also known as predictive search, show suggested results as customers type in the search bar. It helps customers to refine their search and quickly explore your store.
 
-### Search Performance
-- Cache search results
-- Enable/disable search indexing
-- Set search index update frequency
-- Optimize search queries
+To learn more about how search suggestions work, refer to [Predictive search](https://help.shopify.com/en/manual/online-store/storefront-search/predictive-search).
 
-### Search Analytics
-- Track search queries
-- Monitor search results clicks
-- Analyze search conversion rates
-- View search term trends
+- **Enable search suggestions**: Enable this setting to show search suggestions when customers type in the search bar. When enabled, search suggestions will show results for products, collections, pages, and suggested search terms (queries).
 
-### Other Settings
-- Custom search CSS
-- Search page meta tags
-- Search results pagination
-- Search term redirects
-- Synonym and related search terms
-- Search engine optimization (SEO) settings
+- **Show product vendor**: Enable this setting to display product vendor in search suggestions. This setting is visible only when **Enable search suggestions** is enabled.
+
+- **Show product price**: Enable this setting to display product price in search suggestions. This setting is visible only when **Enable search suggestions** is enabled.
