@@ -1,53 +1,30 @@
-# Collection Cards
+# Collection cards
 
-The collection cards settings allow you to customize the appearance and behavior of collection cards displayed on your store's collection pages, homepage, and other collection listings. This includes card layout, image settings, collection information, colors, and hover effects.
+These settings allow you to customize the appearance of collection cards on your storefront. In the **Collection cards** section, you can control the style, text alignment, card content position and color scheme of collection cards.
 
-### Card Layout
-- Card grid layout (number of columns)
-- Card spacing (horizontal and vertical spacing between cards)
-- Card alignment (left, center, right)
-- Card width (fixed or fluid)
-- Card height (fixed or fluid)
+> [!TIP|label:Steps|style:callout]
+> 1.  From your Shopify admin, go to **Online Store** > **Themes** and click **Customize** button next to the Sober theme.
+> 1.  Click **Theme Settings** icon (:gear:), and then open the **Collection cards** section.
+> 1.  Customize the settings to match your preferences.
+> 1.  Click **Save**.
 
-### Image Settings
-- Collection image aspect ratio
-- Image crop style (fit, fill, center)
-- Image border radius
-- Image shadow
-- Image hover effect (zoom, scale, none)
+![Collection cards settings](_images/settings-collection-cards.png)
 
-### Collection Information
-- Collection title font size and weight
-- Collection description text
-- Number of products display
-- Sort by options display
-- View all button placement and style
+### Collection cards
 
-### Colors
-- Card background color
-- Card text color
-- Card border color
-- Card hover background color
-- Card hover text color
-- Card border hover color
+These settings apply to the appearance of collection cards on your store.
 
-### Hover Effects
-- Card hover effect (none, fade, lift, sink)
-- Card hover animation duration
-- Card hover scale effect
-- Card hover shadow intensity
+- **Style**: Select the style for your collection cards. Options are:
+    - **Standard**: Display collection cards in a standard style.
+    - **Card**: Display collection cards in a card style with a background.
 
-### Mobile Specific
-- Mobile card grid layout (number of columns)
-- Mobile card spacing
-- Mobile card width
-- Mobile card height
-- Mobile image aspect ratio
+- **Text alignment**: Select the text alignment for the text within collection cards. Options are:
+    - **Left**: Align text to the left.
+    - **Center**: Align text to the center.
+    - **Right**: Align text to the right.
 
-### Other Settings
-- Card shadow
-- Card transition effects
-- Card focus states
-- Collection image lazy loading
-- Collection image placeholder
-- Custom CSS for collection cards
+- **Card content position**:  This setting is available when the **Card** style is selected. Choose the position of the card content. Options are:
+    - **Top**: Position the content at the top of the card.
+    - **Bottom**: Position the content at the bottom of the card.
+
+- **Color scheme**: Select a color scheme for your collection cards. This setting allows you to apply a predefined set of colors to the collection cards, affecting elements like text, background, and borders.
