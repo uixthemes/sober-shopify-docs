@@ -2,6 +2,8 @@
 
 These settings allow you to customize the badges used in your online store. In the **Badges** section, you can control the settings for predefined badges (New, Sale, Sold out) and custom badges.
 
+![Product badges](_images/product-badges.png)
+
 > [!TIP|label:Steps|style:callout]
 > 1.  From your Shopify admin, go to **Online Store** > **Themes** and click **Customize** button next to the Sober theme.
 > 1.  Click **Theme Settings** icon (:gear:), and then open the **Badges** section.

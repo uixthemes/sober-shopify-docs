@@ -1,87 +1,25 @@
-# Social Media
+# Social media
 
-Configure your social media settings to integrate your store with various social media platforms and customize their appearance and behavior.
+These settings help add links to your social media accounts that display in the header and footer of your online store.
 
-### Social Media Channels
-- Facebook
-- Instagram
-- Twitter
-- Pinterest
-- TikTok
-- YouTube
-- Other platforms
+> [!TIP|label:Steps|style:callout]
+> 1.  From your Shopify admin, go to **Online Store** > **Themes** and click **Customize** button next to the Sober theme.
+> 1.  Click **Theme Settings** icon (:gear:), and then open the **Social media** section.
+> 1.  Add links to your social media accounts.
+> 1.  Click **Save**.
 
-### Social Media Settings
-- Enable/disable social media integration
-- Choose platforms to display
-- Set default social media icons
-- Configure social media meta tags
+![Social media settings](_images/settings-social-media.png)
 
-### Facebook
-- Facebook page URL
-- Facebook app ID
-- Facebook pixel tracking
-- Facebook shop integration
+### Social accounts
 
-### Instagram
-- Instagram profile URL
-- Instagram feed integration
-- Instagram shopping setup
-- Instagram story links
+These settings allow you to add links to your social media accounts. Enter the full URL for each platform you want to display in your store's header and footer.
 
-### Twitter
-- Twitter profile URL
-- Twitter card settings
-- Twitter product cards
-- Twitter button styling
-
-### Pinterest
-- Pinterest profile URL
-- Pinterest rich pins
-- Pinterest product pins
-- Pinterest button styling
-
-### TikTok
-- TikTok profile URL
-- TikTok pixel tracking
-- TikTok product integration
-- TikTok button styling
-
-### YouTube
-- YouTube channel URL
-- YouTube video integration
-- YouTube embed settings
-- YouTube player styling
-
-### Other Platforms
-- Custom platform integration
-- Platform-specific settings
-- API key configuration
-- OAuth setup
-
-### Social Media Icons
-- Icon size
-- Icon color
-- Icon hover effect
-- Icon alignment
-- Custom icons
-
-### Social Media Links
-- Link text
-- Link target (same window/new window)
-- Link rel attributes
-- Link styling
-
-### Social Media Integration
-- Social media sharing buttons
-- Product page sharing
-- Blog post sharing
-- Social media feeds
-- Social media analytics
-
-### Other Settings
-- Social media meta tags
-- Open Graph settings
-- Twitter card settings
-- Social media caching
-- Custom CSS for social media elements
+- **Facebook**: Enter your Facebook page URL (e.g., https://facebook.com/uixthemes.official)
+- **Instagram**: Enter your Instagram profile URL (e.g., https://instagram.com/uixthemes)
+- **YouTube**: Enter your YouTube channel URL (e.g., https://youtube.com/@uixthemes)
+- **TikTok**: Enter your TikTok profile URL (e.g., https://tiktok.com/@shopify)
+- **Twitter**: Enter your Twitter/X profile URL (e.g., https://x.com/uixthemes)
+- **Snapchat**: Enter your Snapchat profile URL (e.g., https://www.snapchat.com/add/shopify)
+- **Pinterest**: Enter your Pinterest profile URL (e.g., https://pinterest.com/uixthemes)
+- **Tumblr**: Enter your Tumblr blog URL (e.g., https://shopify.tumblr.com)
+- **Vimeo**: Enter your Vimeo channel URL (e.g., https://vimeo.com/shopify)
