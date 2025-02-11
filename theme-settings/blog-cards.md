@@ -1,53 +1,27 @@
-# Blog Cards
+# Blog cards
 
-The blog cards settings allow you to customize the appearance and behavior of blog cards displayed on your store's blog pages, homepage, and other content listings. This includes card layout, image settings, blog information, colors, and hover effects.
+These settings allow you to customize the appearance of blog cards on your store. In the **Blog cards** section, you can control the featured image ratio, color scheme, and elements visibility on blog cards.
 
-### Card Layout
-- Card grid layout (number of columns)
-- Card spacing (horizontal and vertical spacing between cards)
-- Card alignment (left, center, right)
-- Card width (fixed or fluid)
-- Card height (fixed or fluid)
+> [!TIP|label:Steps|style:callout]
+> 1.  From your Shopify admin, go to **Online Store** > **Themes** and click **Customize** button next to the Sober theme.
+> 1.  Click **Theme Settings** icon (:gear:), and then open the **Blog cards** section.
+> 1.  Customize the settings to match your preferences.
+> 1.  Click **Save**.
 
-### Image Settings
-- Blog post image aspect ratio
-- Image crop style (fit, fill, center)
-- Image border radius
-- Image shadow
-- Image hover effect (zoom, scale, none)
+![Blog cards settings](_images/settings-blog-cards.png)
 
-### Blog Information
-- Blog post title font size and weight
-- Blog post excerpt text
-- Author information display
-- Date display
-- Read more button placement and style
+### Blog cards
 
-### Colors
-- Card background color
-- Card text color
-- Card border color
-- Card hover background color
-- Card hover text color
-- Card border hover color
+These settings apply to blog cards displayed on the blog page and in blog sections.
 
-### Hover Effects
-- Card hover effect (none, fade, lift, sink)
-- Card hover animation duration
-- Card hover scale effect
-- Card hover shadow intensity
+- **Featured image ratio**: Use this dropdown to select the aspect ratio for featured images on blog cards.
+  - **Adapt to image**: Featured images will display at their natural aspect ratio.
+  - **Square**: Featured images will be cropped to a square (1:1) aspect ratio.
+  - **Portrait**: Featured images will be cropped to a portrait (2:3) aspect ratio.
+  - **Landscape**: Featured images will be cropped to a landscape (3:2) aspect ratio.
 
-### Mobile Specific
-- Mobile card grid layout (number of columns)
-- Mobile card spacing
-- Mobile card width
-- Mobile card height
-- Mobile image aspect ratio
+- **Color scheme**: Use this dropdown to select a color scheme for the blog cards. This setting allows you to apply a predefined set of colors to the blog cards, affecting elements like text, background, and borders.
 
-### Other Settings
-- Card shadow
-- Card transition effects
-- Card focus states
-- Blog post image lazy loading
-- Blog post image placeholder
-- Custom CSS for blog cards
+- **Show date**: Enable this setting to display the blog post date below the blog post title on blog cards.
+
+- **Show excerpt**: Enable this setting to display the blog post excerpt below the blog post title on blog cards. You can change excerpts by editing your blog posts.
