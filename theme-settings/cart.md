@@ -1,54 +1,32 @@
 # Cart
 
-Configure your store's cart settings to optimize the shopping experience for customers.
+These settings allow you to customize the cart page of your online store. In the **Cart** section, you can control how the cart is displayed and what content is shown.
 
-### Cart Settings
-- Enable/disable AJAX cart
-- Set cart page layout
-- Configure cart item limit
-- Enable/disable cart notes
-- Set cart expiration time
-- Configure cart redirection
+> [!TIP|label:Steps|style:callout]
+> 1.  From your Shopify admin, go to **Online Store** > **Themes** and click **Customize** button next to the Sober theme.
+> 1.  Click **Theme Settings** icon (:gear:), and then open the **Cart** section.
+> 1.  Customize the settings to match your preferences.
+> 1.  Click **Save**.
 
-### Cart Display
-- Show/hide item quantity
-- Display item images
-- Show/hide remove button
-- Enable/disable edit button
-- Display item subtotal
-- Show/hide update button
+![Cart settings](_images/settings-cart.png)
 
-### Cart Behavior
-- Enable/disable automatic cart updates
-- Set cart page refresh behavior
-- Configure cart item sorting
-- Enable/disable cart animations
-- Set cart loading behavior
+### Cart type
 
-### Cart Buttons
-- Customize "Add to Cart" button text
-- Customize "Update Cart" button text
-- Customize "Continue Shopping" button text
-- Customize "Checkout" button text
-- Enable/disable button hover effects
+These settings allow you to choose how the cart is displayed on your store when customers click on the cart icon (:shopping_cart:).
 
-### Cart Recommendations
-- Enable/disable product recommendations
-- Set recommendation algorithm
-- Configure number of recommended products
-- Set recommendation layout
-- Enable/disable recommendation animations
+- **Page**: When customers click on the cart icon, they are redirected to the dedicated cart page. This option is suitable when you want to guide customers to a separate page to review their cart and proceed to checkout.
 
-### Cart Security
-- Enable/disable SSL for cart
-- Configure cart session security
-- Set cart cookie expiration
-- Enable/disable cart encryption
-- Configure cart access control
+- **Popup**: When customers click on the cart icon, a popup notification appears, displaying the cart summary. This option allows customers to quickly view their cart without leaving the current page, enhancing the browsing experience.
 
-### Other Settings
-- Custom cart CSS
-- Cart page meta tags
-- Cart item conditions
-- Cart API settings
-- Debug cart functionality
+
+### Cart drawer
+
+These settings apply to the cart drawer.
+
+- **Collection**: Use the **Select** button to choose a collection to display in the cart popup when it is empty. Featuring a collection can encourage customers to continue shopping and discover more products even when their cart is empty.
+
+### Other settings
+
+- **Show vendor**: Enable this option to display the product vendor on the cart page. Showing the vendor can provide additional product information and context for customers.
+
+- **Enable cart note**: Enable this option to allow customers to add a note to their cart. Cart notes can be useful for customers to provide special instructions or requests related to their order.
