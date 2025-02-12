@@ -32,7 +32,7 @@ To use the topbar section:
 
 - **Menu**: Select a menu to display in the topbar. This dropdown allows you to choose from your existing menus, enabling you to add navigation links to the topbar. It supports up to two levels of navigation (main links and dropdowns).
 
-- **Enable country/region selector**: Check this option to display a country/region selector in the topbar. This feature is useful for stores that operate internationally, allowing customers to select their country or region.
+- **Enable country/region selector**: Check this option to display a currency selector in the topbar. This feature is useful for stores that operate internationally, allowing customers to select their country or region.
 
 - **Enable language selector**: Enable this setting to include a language selector in the topbar. This is beneficial for multilingual stores, enabling customers to browse the site in their preferred language. To add languages, go to your [managing languages](https://help.shopify.com/manual/markets/languages)
 

@@ -32,6 +32,7 @@
   - [Announcement bar](header/announcement-bar.md)
   - [Topbar](header/topbar.md)
   - [Header](header/header.md)
+  - [Mega Menu](header/mega-menu.md)
 
 - Footer Group
   - [Footer](footer/general.md)
