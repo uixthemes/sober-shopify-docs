@@ -1,42 +1,22 @@
 # Custom CSS
 
-Add custom CSS styles to further customize your theme beyond the built-in settings.
+The **Custom CSS** section allows you to enter your own CSS code to customize the appearance of your online store.
 
-### Custom CSS Settings
-- Add global CSS styles
-- Customize specific sections
-- Override default styles
-- Add responsive design styles
-- Include CSS animations
-- Add custom fonts
-- Modify spacing and layout
-- Change default colors
-- Add hover effects
-- Include custom media queries
+> [!TIP|label:Steps|style:callout]
+> 1.  From your Shopify admin, go to **Online Store** > **Themes** and click **Customize** button next to the Sober theme.
+> 1.  Click **Theme Settings** icon (:gear:), and then open the **Custom CSS** section.
+> 1.  Add your custom CSS code into the textarea.
+> 1.  Click **Save**.
 
-### Global Styles
-- Body styles (font, background, etc.)
-- Container styles (max-width, padding, etc.)
-- Link styles (color, hover, etc.)
-- Heading styles (font size, color, etc.)
-- Paragraph styles (font size, line height, etc.)
+![Custom CSS settings](_images/settings-custom-css.png)
 
-### Section-Specific Styles
-- Header styles
-- Footer styles
-- Product grid styles
-- Collection page styles
-- Blog post styles
-- Page template styles
-- Navigation styles
-- Sidebar styles
-- Modal styles
+### Custom CSS
 
-### Additional Features
-- Enable/disable custom CSS
-- Set custom CSS priority
-- Debug custom CSS
-- Export custom CSS
-- Import custom CSS
-- CSS version control
-- CSS documentation
+- **Custom CSS**: This textarea allows you to add custom CSS code. Use this setting to:
+    - Customize the appearance of your online store's elements beyond the default settings. For example, you can customize the styling of buttons to match your brand.
+    - Apply unique styling to specific text elements or sections of your store.
+    - Override the theme's default styles to achieve a specific design.
+
+    Custom CSS added here will affect all pages in your online store, except the checkout page.
+
+    For more information about adding custom CSS to your Shopify theme, refer to the documentation of [Adding custom CSS to your theme](https://help.shopify.com/en/manual/online-store/themes/theme-structure/extend/add-css).
