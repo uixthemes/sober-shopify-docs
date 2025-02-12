@@ -1,38 +1,17 @@
-# Currency Format
+# Currency format
 
-Configure how prices are displayed in your store, including currency formatting, decimal places, and currency conversion settings.
+In the **Currency format** section, you can control how currency is displayed in your store, specifically whether to show currency codes alongside prices.
 
-### Currency Settings
-- Select store currency
-- Set currency symbol position (before or after amount)
-- Choose currency symbol type (e.g., $, €, £)
-- Enable/disable currency conversion
-- Set default customer currency (geolocation-based or fixed)
-- Allow customers to switch currencies
+> [!TIP|label:Steps|style:callout]
+> 1.  From your Shopify admin, go to **Online Store** > **Themes** and click **Customize** button next to the Sober theme.
+> 1.  Click **Theme Settings** icon (:gear:), and then open the **Currency format** section.
+> 1.  Configure the settings to control currency display.
+> 1.  Click **Save**.
 
-### Price Formatting
-- Enable/disable price decimal places
-- Set number of decimal places
-- Add space or comma as thousand separator
-- Format prices with or without currency symbol
-- Set price precision (e.g., .00, .0)
+![Currency format settings](_images/settings-currency-format.png)
 
-### Conversion Rates
-- Set manual conversion rates
-- Enable automatic currency conversion
-- Select conversion rate provider
-- Set conversion rate update frequency
+### Currency codes
 
-### Price Display
-- Show prices including tax (where applicable)
-- Display original price with discounted price
-- Show "From" price for range pricing
-- Enable "On Sale" badge
-- Display price in customer's local currency
+This setting lets you choose whether to display currency codes along with prices in your store.
 
-### Advanced Settings
-- Custom currency formatting
-- Price display conditions
-- Currency conversion rounding rules
-- Export currency settings
-- Debug currency conversion
+- **Show currency codes**: Enable this setting to display currency codes (e.g., USD, EUR, CAD) alongside prices on your storefront, such as in the cart and checkout. When disabled, only the currency symbol will be shown. By default, this setting is disabled.
