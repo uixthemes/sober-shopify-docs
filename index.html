@@ -41,16 +41,24 @@
     .sidebar li > p {
       margin-left: 5px;
     }
+	.sidebar li.folder {
+		margin-top: 15px;
+		margin-bottom: 15px;
+	}
     .sidebar li.folder > p {
       font-size: 13px;
       text-transform: uppercase;
+	  padding-right: 25px;
     }
-
     .sidebar-nav p.active > a {
       border-right: 2px solid;
       color: var(--accent);
       font-weight: 600;
     }
+	.sidebar-nav ul:not(.app-sub-sidebar)>li:not(.file)::before {
+		left: auto;
+		right: 12px;
+	}
 
     #docsify-darklight-theme {
       left: auto;

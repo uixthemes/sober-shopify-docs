@@ -29,11 +29,12 @@
   - [Custom CSS](theme-settings/custom-css.md)
 
 - Header Group
+  - [Announcement bar](header/announcement-bar.md)
   - [Topbar](header/topbar.md)
-  - [Header Main](header/header.md)
+  - [Header](header/header.md)
 
 - Footer Group
-  - [Footer Main](footer/general.md)
+  - [Footer](footer/general.md)
 
 - Homepage
 
