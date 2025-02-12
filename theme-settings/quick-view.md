@@ -1,41 +1,31 @@
-# Quick View
+# Quick view
 
-Configure the quick view functionality to enhance the shopping experience by allowing customers to view product details without leaving the current page.
+These settings allow you to customize the product quick-view modal on your online store. In the **Quick view** section, you can control the text alignment, variant picker type, and visibility of product elements in the quick view modal.
 
-### Quick View Settings
-- Enable/disable quick view
-- Set quick view layout (modal, slide-in, etc.)
-- Configure quick view trigger (hover, click, etc.)
-- Set quick view animation speed
-- Enable/disable quick view close button
-- Configure quick view overlay opacity
+> [!TIP|label:Steps|style:callout]
+> 1.  From your Shopify admin, go to **Online Store** > **Themes** and click **Customize** button next to the Sober theme.
+> 1.  Click **Theme Settings** icon (:gear:), and then open the **Quick view** section.
+> 1.  Customize the quick view modal by adjusting the settings.
+> 1.  Click **Save**.
 
-### Product Information
-- Display product name
-- Show/hide product description
-- Display product price
-- Show/hide product reviews
-- Display product variants
-- Show/hide product images
+![Quick view settings](_images/settings-quick-view.png)
 
-### Image Settings
-- Set image size and quality
-- Enable/disable image zoom
-- Configure image slider settings
-- Set image lazy loading
-- Enable/disable image hover effects
+### Quick view
 
-### Button Customization
-- Customize "Add to Cart" button text
-- Customize "View Full Details" button text
-- Enable/disable button hover effects
-- Set button layout and spacing
-- Configure button colors and styles
+These settings apply to the product quick-view modal on your store.
 
-### Additional Features
-- Enable/disable wishlist button
-- Show/hide compare button
-- Enable/disable share button
-- Configure social media sharing options
-- Set custom quick view CSS
-- Debug quick view functionality
+- **Text alignment**: Use the radio buttons to set the text alignment within the quick view modal. Options are:
+    - **Left**: Align text to the left.
+    - **Center**: Align text to the center.
+    - **Right**: Align text to the right.
+
+- **Variant picker type**: Use this dropdown to select the style of variant options displayed in the quick view modal. Options are:
+	- **Dropdown**: Display variant options in a dropdown menu.
+	- **Pills**: Display variant options as pills (buttons).
+    - **Swatches**: Display variant options as color swatches or image swatches if available.
+
+- **Show product rating**: Enable this setting to display the product rating in the quick view modal. When enabled, the star rating will be visible if product reviews are available.
+
+- **Show dynamic checkout buttons**: Enable this setting to display dynamic checkout buttons in the quick view modal. Dynamic checkout buttons let customers check out directly from the product quick view using a payment method like PayPal or Apple Pay.
+
+- **Show wishlist button**: Enable this setting to display the wishlist button in the quick view modal. Customers can add products to their wishlist directly from the quick view.
