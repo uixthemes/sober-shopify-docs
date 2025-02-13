@@ -12,21 +12,21 @@ This section is displayed at the very bottom of your pages, serving as the final
 
 To use the footer section:
 
-1.  Go to **Online Store > Themes > Customize**.
-2.  In the theme editor, select **Footer** area.
-3.  The **Footer** section is added by default.
-4.  Configure the settings to match your needs.
+1. Go to **Online Store > Themes > Customize**.
+2. In the theme editor, select **Footer** area.
+3. The **Footer** section is added by default.
+4. Configure the settings to match your needs.
 
 ## Settings
 
-![Footer section's settings](_images/footer-settings.png "Footer section's settings")
+![Footer section's settings](_images/footer-settings.png)
 
 #### Layout
 
 - **Content width**: Select the layout for the footer section, options are:
-    - **Container**:  The content is restricted to a container with a maximum width, creating side margins on larger screens.
-    - **Wide**: The content expands to a wider container size than 'Container' but still maintains side margins.
-    - **Fullwidth**: The content expands to the full width of the screen.
+  - **Container**:  The content is restricted to a container with a maximum width, creating side margins on larger screens.
+  - **Wide**: The content expands to a wider container size than 'Container' but still maintains side margins.
+  - **Fullwidth**: The content expands to the full width of the screen.
 
 - **Color scheme**: Choose a [color scheme](/theme-settings/colors.md) for the footer. This setting applies background and text colors to the footer section, ensuring visual consistency with your store's design.
 
@@ -46,7 +46,7 @@ To use the footer section:
 
 #### Social media icons
 
-- **Show social media icons**: Enable this option to display social media icons in the footer. To configure social media links, go to  **Theme settings > Social media**.
+- **Show social media icons**: Enable this option to display social media icons in the footer. To configure social media links, go to [Social media settings](/theme-settings/social-media.md).
 
 #### Payment methods
 
