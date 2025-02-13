@@ -6,7 +6,7 @@ The topbar is a section located at the very top of your storefront, designed to 
 
 This bar is displayed above the main header, providing a consistent and easily accessible area for important links and information.
 
-### Usage
+## Usage
 
 ![Topbar in editor](_images/topbar-editor.png)
 
@@ -17,12 +17,12 @@ To use the topbar section:
 1. Click **Add section** and choose **Header top**.
 1. Configure the settings to match your needs.
 
-### Settings
+## Settings
 
 ![Topbar section's settings](_images/topbar-settings.png)
 
 
-- **Color scheme**: Choose from your theme's predefined [color scheme](../theme-settings/colors.md) to match your store's design.
+- **Color scheme**: Choose from your theme's predefined [color scheme](/theme-settings/colors.md) to match your store's design.
 
 - **Height**: Adjust the height of the topbar in pixels using the slider. This setting allows you to control the vertical size of the topbar to fit your content and design preferences.
 
@@ -36,9 +36,9 @@ To use the topbar section:
 
 - **Enable language selector**: Enable this setting to include a language selector in the topbar. This is beneficial for multilingual stores, enabling customers to browse the site in their preferred language. To add languages, go to your [managing languages](https://help.shopify.com/manual/markets/languages)
 
-- **Show social media icons**: Enable this option to display social media icons in the topbar. To display your social media accounts, link them in your [theme settings](../theme-settings/social-media.md).
+- **Show social media icons**: Enable this option to display social media icons in the topbar. To display your social media accounts, link them in your [theme settings](/theme-settings/social-media.md).
 
-### Layout Behavior
+#### Layout Behavior
 
 The Header Top section automatically adjusts its layout based on the enabled features:
 

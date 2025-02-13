@@ -35,7 +35,12 @@
   - [Mega Menu](header/mega-menu.md)
 
 - Footer Group
-  - [Footer](footer/general.md)
+  - [Divider](footer/divider.md)
+  - [Email signup](footer/email-signup.md)
+  - [Footer Columns](footer/footer-columns.md)
+  - [Footer Instagram](footer/footer-instagram.md)
+  - [Footer](footer/footer.md)
+  - [Newsletter popup](footer/newsletter-popup.md)
 
 - Homepage
 

@@ -31,7 +31,7 @@ The header section offers a wide range of customization options, allowing you to
 
 - **Content width**:  Control the width of the header content, choose between:
 
-  - **Container**:  The header content will be constrained to the [layout container width](../theme-settings/layout.md).
+  - **Container**:  The header content will be constrained to the [layout container width](/theme-settings/layout.md).
   - **Wide**: The header content will use a wider container width.
   - **Fullwidth**: The header content will span the full width of the screen.
 

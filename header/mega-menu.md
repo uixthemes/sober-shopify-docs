@@ -61,7 +61,7 @@ The **Collection** block allows you to feature a specific collection within your
 - **Collection**: Select the collection you want to feature in the mega menu block.
 - **Image ratio**: Select the aspect ratio for the collection images displayed in the block.
 - **Card style**: Choose the style for displaying collection cards (Standard or Card).
-- **Color scheme**: Choose a [color scheme](../theme-settings/colors.md) for the collection block.
+- **Color scheme**: Choose a [color scheme](/theme-settings/colors.md) for the collection block.
 - **Width**: Adjust the width of the collection block within the mega menu, from 100px to 600px.
 
 ### Liquid block

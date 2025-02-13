@@ -7,7 +7,7 @@ The announcement bar is a section located at the very top of your storefront, de
 
 This bar is displayed above the header, ensuring it's one of the first elements visitors see when they land on your site.
 
-### Usage
+## Usage
 
 ![Announcement bar in editor](_images/announcement-bar-editor.png)
 
@@ -19,13 +19,13 @@ To use the announcement bar section:
 1.  Configure the settings to match your needs.
 1.  Add announcement messages by adding blocks to the section.
 
-### Settings
+## Settings
 
 ![Annoucement bar section's settings](_images/announcement-bar-settings.png "Annoucement bar section's settings")
 
 #### Color scheme
 
-- **Color scheme**: Choose a [color scheme](../theme-settings/colors.md) for the announcement bar. This setting changes the background and text colors of the section, allowing you to visually integrate it with your store's design.
+- **Color scheme**: Choose a [color scheme](/theme-settings/colors.md) for the announcement bar. This setting changes the background and text colors of the section, allowing you to visually integrate it with your store's design.
 
 #### Announcements
 
@@ -35,11 +35,11 @@ To use the announcement bar section:
 
 - **Enable close button**: Check this option to display a close button on the announcement bar. This allows customers to dismiss the announcement bar if they wish.
 
-### Blocks
+## Blocks
 
 ![Announcement bar block's settings](_images/announcement-bar-block-settings.png "Announcement bar block's settings")
 
-#### Announcement
+### Announcement
 
 Add multiple announcement blocks to display different messages in the announcement bar. Each block has the following settings:
 
