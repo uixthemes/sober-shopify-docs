@@ -1,4 +1,4 @@
-# Divider
+# Divider Section
 
 The divider section is a visual separator used to divide content sections within a page, enhancing the visual structure and readability of your storefront. It helps to create clear distinctions between different content blocks, making your page layout more organized and easier to navigate.
 

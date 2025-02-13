@@ -57,6 +57,7 @@
 - Sections
   - [Slideshow](sections/knowledge-base.md)
   - [Divider](sections/divider.md)
+  - [Email signup](sections/email-signup.md)
 
 - Updates
   - [Update Theme](update/update-theme.md)
