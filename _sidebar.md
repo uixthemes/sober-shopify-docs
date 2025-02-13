@@ -56,6 +56,7 @@
 
 - Sections
   - [Slideshow](sections/knowledge-base.md)
+  - [Divider](sections/divider.md)
 
 - Updates
   - [Update Theme](update/update-theme.md)
