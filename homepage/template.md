@@ -1,6 +1,6 @@
 # Homepage Template
 
-The **Homepage** template is the default template for your store's homepage. With the default homepage template, it's designed to showcase your products and collections in an engaging and visually appealing way, as seen on the [Sober theme demo site](https://sober-demo.myshopify.com/).
+The **Homepage** template is the default template for your store's homepage. With the default homepage template, it's designed to showcase your products and collections in an engaging and visually appealing way, as seen on the [Sober theme demo site](https://sober-demo.myshopify.com/?preview_theme_id=176088416550).
 
 Customizing the Homepage template is similar to customizing any other template within Shopify themes. It is built using a combination of sections, which are modular content blocks that you can customize and arrange to create your desired homepage layout.
 
