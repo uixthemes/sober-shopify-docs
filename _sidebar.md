@@ -36,17 +36,27 @@
 
 - Footer Group
   - [Divider](footer/divider.md)
-  - [Email signup](footer/email-signup.md)
+  - [Email Signup](footer/email-signup.md)
   - [Footer Columns](footer/footer-columns.md)
   - [Footer Instagram](footer/footer-instagram.md)
   - [Footer](footer/footer.md)
   - [Newsletter popup](footer/newsletter-popup.md)
 
 - Homepage
+  - [Homepage Template](homepage/template.md)
+  - [Choose a Design](homepage/choose-a-design.md)
+  - [Fullscreen Layouts](homepage/fullscreen.md)
 
 - Collection
+  - [Collection Template](collection/template.md)
+  - [Collection Banner](collection/header-banner.md)
+  - [Product Filters](collection/filters.md)
 
 - Product
+  - [Product Template](product/template.md)
+  - [Product Settings](product/settings.md)
+  - [Product Tabs](product/tabs.md)
+  - [Related Products](product/related-products.md)
 
 - Blog
 
@@ -54,7 +64,7 @@
   - [Homepages](pages/create-new-page.md)
   - [Collection](pages/page-templates.md)
 
-- Sections
+- Theme Sections
   - [Slideshow](sections/knowledge-base.md)
   - [Divider](sections/divider.md)
   - [Email signup](sections/email-signup.md)
