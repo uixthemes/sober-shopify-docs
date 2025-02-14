@@ -1,4 +1,4 @@
-# Importing Demo Versions <!-- {docsify-ignore-all} -->
+# Importing a Demo <!-- {docsify-ignore-all} -->
 
 The Sober Shopify theme is provided with different demo versions to help you quickly set up your store. To use a demo version for your homepage, you need to edit the theme's code and replace the content of the `templates/index.json` file with the content of a selected demo version.
 
@@ -38,20 +38,20 @@ Before you start, please note that importing demo versions requires editing the 
 The table below provides links to download the demo presets for the Sober Shopify theme. You can download the demo version you want to use and follow the instructions above to import it to your theme.
 
 | Demo                          | Download                                                                 |
-| ----------------------------- | ----------------------------------------------------------------------------- |
-| Minimal                       | [Download](https://uix.store/demos/sober-shopify/homepages/minimal.zip)                 |
-| Modern                        | [Download](https://uix.store/demos/sober-shopify/homepages/modern.zip)                  |
-| Classic                       | [Download](https://uix.store/demos/sober-shopify/homepages/classic.zip)                 |
-| Clean                         | [Download](https://uix.store/demos/sober-shopify/homepages/clean.zip)                   |
-| Categories                    | [Download](https://uix.store/demos/sober-shopify/homepages/categories.zip)              |
-| Collections                   | [Download](https://uix.store/demos/sober-shopify/homepages/collections.zip)             |
-| Lookbook                      | [Download](https://uix.store/demos/sober-shopify/homepages/lookbook.zip)                |
-| Parallax                      | [Download](https://uix.store/demos/sober-shopify/homepages/parallax.zip)                |
-| Fullscreen Collage            | [Download](https://uix.store/demos/sober-shopify/homepages/fullscreen-collage.zip)      |
-| Fullscreen Slider             | [Download](https://uix.store/demos/sober-shopify/homepages/fullscreen-slider.zip)       |
-| Furniture                     | [Download](https://uix.store/demos/sober-shopify/homepages/furniture.zip)               |
-| Home & Gift                   | [Download](https://uix.store/demos/sober-shopify/homepages/gift.zip)             |
-| Home Decor                    | [Download](https://uix.store/demos/sober-shopify/homepages/decor.zip)              |
-| Home & Living                 | [Download](https://uix.store/demos/sober-shopify/homepages/living.zip)            |
-| Kitchen & Dining              | [Download ](https://uix.store/demos/sober-shopify/homepages/kitchen-dining.zip)         |
-| Decor Gifts                   | [Download](https://uix.store/demos/sober-shopify/homepages/decor-gifts.zip)              |
+| ----------------------------- | ---------------------------------------------------------------------------- |
+| Minimal                       | [Download](https://uix.store/data/sober-shopify/minimal.zip)                 |
+| Modern                        | [Download](https://uix.store/data/sober-shopify/modern.zip)                  |
+| Classic                       | [Download](https://uix.store/data/sober-shopify/classic.zip)                 |
+| Clean                         | [Download](https://uix.store/data/sober-shopify/clean.zip)                   |
+| Categories                    | [Download](https://uix.store/data/sober-shopify/categories.zip)              |
+| Collections                   | [Download](https://uix.store/data/sober-shopify/collections.zip)             |
+| Lookbook                      | [Download](https://uix.store/data/sober-shopify/lookbook.zip)                |
+| Parallax                      | [Download](https://uix.store/data/sober-shopify/parallax.zip)                |
+| Fullscreen Collage            | [Download](https://uix.store/data/sober-shopify/fullscreen-collage.zip)      |
+| Fullscreen Slider             | [Download](https://uix.store/data/sober-shopify/fullscreen-slider.zip)       |
+| Furniture                     | [Download](https://uix.store/data/sober-shopify/furniture.zip)               |
+| Home & Gift                   | [Download](https://uix.store/data/sober-shopify/gift.zip)                    |
+| Home Decor                    | [Download](https://uix.store/data/sober-shopify/decor.zip)                   |
+| Home & Living                 | [Download](https://uix.store/data/sober-shopify/living.zip)                  |
+| Kitchen & Dining              | [Download ](https://uix.store/data/sober-shopify/kitchen-dining.zip)         |
+| Decor Gifts                   | [Download](https://uix.store/data/sober-shopify/decor-gifts.zip)             |
