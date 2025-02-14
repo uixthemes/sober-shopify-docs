@@ -49,8 +49,9 @@
 
 - Collection
   - [Collection Template](collection/template.md)
-  - [Collection Banner](collection/header-banner.md)
-  - [Product Filters](collection/filters.md)
+  - [Collection Banner](collection/collection-banner.md)
+  - [Collection Product Grid](collection/product-grid.md)
+  - [Product Filters](collection/product-filters.md)
 
 - Product
   - [Product Template](product/template.md)
