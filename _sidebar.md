@@ -55,7 +55,7 @@
 
 - Product
   - [Product Template](product/template.md)
-  - [Product Settings](product/settings.md)
+  - [Product Information](product/product-information.md)
   - [Product Tabs](product/product-tabs.md)
   - [Related Products](product/related-products.md)
 
