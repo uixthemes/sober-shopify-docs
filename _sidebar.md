@@ -60,10 +60,17 @@
   - [Related Products](product/related-products.md)
 
 - Blog
+  - [Blog Template](blog/blog-template.md)
+  - [Post Template](blog/post-template.md)
+  - [Sidebar](blog/sidebar.md)
 
 - Other Pages
-  - [Homepages](pages/create-new-page.md)
-  - [Collection](pages/page-templates.md)
+  - [Cart](pages/cart.md)
+  - [Wishlist](pages/wishlist.md)
+  - [About](pages/about.md)
+  - [Contact](pages/contact.md)
+  - [Coming Soon](pages/coming-soon.md)
+  - [404 Page](pages/404.md)
 
 - Theme Sections
   - [Slideshow](sections/knowledge-base.md)
