@@ -56,7 +56,7 @@
 - Product
   - [Product Template](product/template.md)
   - [Product Settings](product/settings.md)
-  - [Product Tabs](product/tabs.md)
+  - [Product Tabs](product/product-tabs.md)
   - [Related Products](product/related-products.md)
 
 - Blog
