@@ -46,3 +46,7 @@ This section provides the following settings:
 - **Pagination**:  Sets the style of pagination for navigating between pages of blog posts. Options include "Number" (using page numbers) and "Button" (using a "Load More" button).
 - **Sidebar position**:  Configures the position of the sidebar on the blog page, either on the "Left" or "Right" side of the blog posts, allowing you to place sidebar content strategically. Please refer to the [Blog Sidebar](/blog/sidebar.md) documentation for more information on configuring the sidebar content.
 - **Section Padding Top / Bottom**:  Adjusts the vertical spacing (padding) at the top and bottom of the section, controlling its height and visual spacing.
+
+## Sidebar
+
+Sidebar content in the Blog Template is built using blocks from the **Blog posts** section. For detailed information on how to configure the sidebar, please refer to the [Blog Sidebar](/blog/sidebar.md) documentation.
