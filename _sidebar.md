@@ -65,11 +65,16 @@
   - [Sidebar](blog/sidebar.md)
 
 - Other Pages
+  - [Collection List](pages/collection-list.md)
+  - [Search](pages/search.md)
   - [Cart](pages/cart.md)
   - [Wishlist](pages/wishlist.md)
   - [About](pages/about.md)
   - [Contact](pages/contact.md)
   - [Coming Soon](pages/coming-soon.md)
+  - [Team](pages/team.md)
+  - [Stores](pages/stores.md)
+  - [FAQs](pages/faqs.md)
   - [404 Page](pages/404.md)
 
 - Theme Sections
