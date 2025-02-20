@@ -17,6 +17,9 @@ By default, the Wishlist template includes the following sections:
 2. In the theme editor, select **Pages > Wishlist** template in template dropdown.
 3. Customize the template by editing section's settings.
 
+> [!NOTE]
+> Because this is a custom page template. To use this template, you need to create a page under **Online store > Pages** and select this template from the **_Template_** dropdown.
+
 ## Store navigation
 
 The **Store navigation** section displays quick links to essential pages on the store, such as the cart, wishlist, customer account, and login/logout links. This section helps customers quickly navigate to other important pages.
