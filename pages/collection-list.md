@@ -1,4 +1,4 @@
-# Collection List Template
+# Collection List
 
 The **Collection List** template is used to display a page featuring a list of collections. This template is useful for showcasing different categories or selections of products in your store, helping customers to easily navigate and discover various collections.
 

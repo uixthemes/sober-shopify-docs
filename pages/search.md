@@ -1,4 +1,4 @@
-# Search
+# Search Page
 
 The **Search** template is used to display a page featuring search results based on customer queries. This template is essential for helping customers find products they are looking for in your store.
 
