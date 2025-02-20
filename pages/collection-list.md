@@ -8,6 +8,12 @@ By default, the Collection List template includes the following sections:
 
 - **Main Collection List**: Displays the collections in a grid layout. This section includes settings for customizing the layout and sorting of collections.
 
+## Usage
+
+1. Go to **Online Store > Themes > Customize**.
+1. In the theme editor, select **Collection list** template in template dropdown.
+1. Customize the template by editing section's settings.
+
 ## Main Collection List
 
 The **Main Collection List** section is the primary content area for the collection list page, showcasing collections to visitors.

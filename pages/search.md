@@ -12,8 +12,8 @@ By default, the Search template includes the following sections:
 ## Usage
 
 1. Go to **Online Store > Themes > Customize**.
-1. In the theme editor, select **Search** template.
-1. Customize the template by editing sections' settings. You can edit, add, or remove sections to build your template.
+1. In the theme editor, select **Collection list** template in template dropdown.
+1. Customize the template by editing section's settings.
 
 ## Collection Banner
 
