@@ -83,6 +83,7 @@
   - [Divider](sections/divider.md)
   - [Email signup](sections/email-signup.md)
   - [Features](sections/features.md)
+  - [Testimonial](sections/testimonial.md)
 
 - Updates
   - [Update Theme](update/update-theme.md)
