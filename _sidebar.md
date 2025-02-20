@@ -62,7 +62,7 @@
 - Blog
   - [Blog Template](blog/blog-template.md)
   - [Post Template](blog/post-template.md)
-  - [Sidebar](blog/sidebar.md)
+  - [Blog Sidebar](blog/sidebar.md)
 
 - Other Pages
   - [Collection List](pages/collection-list.md)

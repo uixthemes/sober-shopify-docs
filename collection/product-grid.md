@@ -18,6 +18,8 @@ This section provides the following settings to customize the display of product
 - **Content width**:  Choose between "Container" (boxed layout) or "Fullwidth" to control the section's width.
 - **Pagination**:  Select the pagination style for navigating through products:
   - **Load more**: Displays a "Load more" button to load additional products.
+  - **Infinite scroll**: Automatically loads additional products when the user reaches the end of the page.
+  - **Numeric**: Displays a numbered pagination for navigating to specific pages.
 
 ### Filtering and sorting
 
