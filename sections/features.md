@@ -11,7 +11,7 @@ This section is an effective way to communicate the value proposition of your st
 To use the **Features** section:
 
 1. Go to **Online Store > Themes > Customize**.
-2. In the theme editor, select the section where you want to add the features section.
+2. In the theme editor, select the template where you want to add the Features section.
 3. Click **Add section** and choose **Features**.
 4. Configure the settings to customize the appearance and content of the features section.
 5. Add **Image with text** blocks to showcase individual features.

@@ -84,6 +84,7 @@
   - [Email signup](sections/email-signup.md)
   - [Features](sections/features.md)
   - [Testimonial](sections/testimonial.md)
+  - [Logos](sections/logos.md)
 
 - Updates
   - [Update Theme](update/update-theme.md)

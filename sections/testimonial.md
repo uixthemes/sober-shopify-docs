@@ -11,7 +11,7 @@ This section typically includes an image of the person giving the testimonial, t
 To use the testimonial section:
 
 1. Go to **Online Store > Themes > Customize**.
-2. In the theme editor, select the section where you want to add the testimonial.
+2. In the theme editor, select the template where you want to add the Testimonial.
 3. Click **Add section** and choose **Testimonial**.
 4. Configure the settings to customize the appearance and content of the testimonial section.
 5. Drag and drop the testimonial section to place it where you want it to appear on the page.
