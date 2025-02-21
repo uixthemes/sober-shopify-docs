@@ -90,6 +90,7 @@
   - [Contact Form](sections/contact-form.md)
   - [Team Members](/sections/team-members.md)
   - [Store locations](/sections/store-locations.md)
+  - [FAQs](/sections/faqs.md)
 
 - Updates
   - [Update Theme](update/update-theme.md)
