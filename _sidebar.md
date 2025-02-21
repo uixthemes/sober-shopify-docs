@@ -88,6 +88,7 @@
   - [Logos](sections/logos.md)
   - [Contact Information](sections/contact-information.md)
   - [Contact Form](sections/contact-form.md)
+  - [Team Members](/sections/team-members.md)
 
 - Updates
   - [Update Theme](update/update-theme.md)
