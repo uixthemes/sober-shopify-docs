@@ -85,6 +85,8 @@
   - [Features](sections/features.md)
   - [Testimonial](sections/testimonial.md)
   - [Logos](sections/logos.md)
+  - [Contact Information](sections/contact-information.md)
+  - [Contact Form](sections/contact-form.md)
 
 - Updates
   - [Update Theme](update/update-theme.md)
