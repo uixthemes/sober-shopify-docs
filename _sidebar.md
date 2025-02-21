@@ -89,6 +89,7 @@
   - [Contact Information](sections/contact-information.md)
   - [Contact Form](sections/contact-form.md)
   - [Team Members](/sections/team-members.md)
+  - [Store locations](/sections/store-locations.md)
 
 - Updates
   - [Update Theme](update/update-theme.md)
