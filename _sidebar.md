@@ -73,7 +73,7 @@
   - [About Me](pages/about-fullscreen.md)
   - [Contact Us](pages/contact.md)
   - [Contact Me](pages/fullscreen.md)
-  - [Coming Soon](pages/coming-soon.md)
+  - [Coming Soon](pages/password.md)
   - [Team](pages/team.md)
   - [Stores](pages/stores.md)
   - [FAQs](pages/faqs.md)
