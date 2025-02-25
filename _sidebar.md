@@ -107,7 +107,6 @@
   - [Rich Text](sections/rich-text.md)
   - [Slideshow](sections/slideshow.md)
   - [Slideshow Collage](sections/slideshow-collage.md)
-  - [Store Navigation](sections/store-navigation.md)
   - [Team Members](sections/team-members.md)
   - [Testimonial](sections/testimonial.md)
 
