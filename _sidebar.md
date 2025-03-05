@@ -113,7 +113,3 @@
 - Updates
   - [Update Theme](update/update-theme.md)
   - [Changelog](update/changelog.md)
-
-- FAQs
-
-- Troubleshooting
