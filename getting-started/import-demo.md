@@ -39,19 +39,19 @@ The table below provides links to download the demo presets for the Sober Shopif
 
 | Demo                          | Download                                                                 |
 | ----------------------------- | ---------------------------------------------------------------------------- |
-| Minimal                       | [Download](https://uix.store/data/sober-shopify/minimal.zip)                 |
-| Modern                        | [Download](https://uix.store/data/sober-shopify/modern.zip)                  |
-| Classic                       | [Download](https://uix.store/data/sober-shopify/classic.zip)                 |
-| Clean                         | [Download](https://uix.store/data/sober-shopify/clean.zip)                   |
-| Categories                    | [Download](https://uix.store/data/sober-shopify/categories.zip)              |
-| Collections                   | [Download](https://uix.store/data/sober-shopify/collections.zip)             |
-| Lookbook                      | [Download](https://uix.store/data/sober-shopify/lookbook.zip)                |
-| Parallax                      | [Download](https://uix.store/data/sober-shopify/parallax.zip)                |
-| Fullscreen Collage            | [Download](https://uix.store/data/sober-shopify/fullscreen-collage.zip)      |
-| Fullscreen Slider             | [Download](https://uix.store/data/sober-shopify/fullscreen-slider.zip)       |
-| Furniture                     | [Download](https://uix.store/data/sober-shopify/furniture.zip)               |
-| Home & Gift                   | [Download](https://uix.store/data/sober-shopify/gift.zip)                    |
-| Home Decor                    | [Download](https://uix.store/data/sober-shopify/decor.zip)                   |
-| Home & Living                 | [Download](https://uix.store/data/sober-shopify/living.zip)                  |
-| Kitchen & Dining              | [Download ](https://uix.store/data/sober-shopify/kitchen-dining.zip)         |
-| Decor Gifts                   | [Download](https://uix.store/data/sober-shopify/decor-gifts.zip)             |
+| Minimal                       | [Download](https://uix.store/data/sober-shopify/home-v1.zip)                 |
+| Modern                        | [Download](https://uix.store/data/sober-shopify/home-v2.zip)                 |
+| Classic                       | [Download](https://uix.store/data/sober-shopify/home-v3.zip)                 |
+| Clean                         | [Download](https://uix.store/data/sober-shopify/home-v4.zip)                 |
+| Categories                    | [Download](https://uix.store/data/sober-shopify/home-v5.zip)                 |
+| Collections                   | [Download](https://uix.store/data/sober-shopify/home-v6.zip)                 |
+| Lookbook                      | [Download](https://uix.store/data/sober-shopify/home-v7.zip)                 |
+| Parallax                      | [Download](https://uix.store/data/sober-shopify/home-v8.zip)                 |
+| Fullscreen Collage            | [Download](https://uix.store/data/sober-shopify/home-v9.zip)                 |
+| Fullscreen Slider             | [Download](https://uix.store/data/sober-shopify/home-v10.zip)                |
+| Furniture                     | [Download](https://uix.store/data/sober-shopify/home-v11.zip)                |
+| Home & Gift                   | [Download](https://uix.store/data/sober-shopify/home-v12.zip)                |
+| Home Decor                    | [Download](https://uix.store/data/sober-shopify/home-v13.zip)                |
+| Home & Living                 | [Download](https://uix.store/data/sober-shopify/home-v14.zip)                |
+| Kitchen & Dining              | [Download](https://uix.store/data/sober-shopify/home-v15.zip)                |
+| Decor Gifts                   | [Download](https://uix.store/data/sober-shopify/home-v16.zip)                |
