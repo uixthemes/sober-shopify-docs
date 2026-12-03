@@ -13,6 +13,10 @@ export default defineConfig({
       customCss: ['./src/styles/custom.css'],
       lastUpdated: true,
       plugins: [starlightImageZoom()],
+      // "Get Support" and "Buy Sober" links in the top bar.
+      components: {
+        SocialIcons: './src/components/HeaderLinks.astro',
+      },
       // Sidebar mirrors the original Docsify _sidebar.md navigation.
       sidebar: [
         {
@@ -153,11 +157,6 @@ export default defineConfig({
         {
           label: 'Updates',
           items: ['updates/update-theme', 'updates/changelog'],
-        },
-        { label: 'Get support', link: 'https://uix.ticksy.com/' },
-        {
-          label: 'Buy Sober',
-          link: 'https://themeforest.net/item/sober-minimal-multipurpose-shopify-theme-for-high-conversion-rates/57615911',
         },
       ],
     }),
