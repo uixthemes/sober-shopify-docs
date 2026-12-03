@@ -1,0 +1,66 @@
+---
+title: Sober Shopify Documentation
+description: User documentation for the Sober Shopify theme by UIX Themes.
+template: splash
+head:
+  # The old Docsify site used hash URLs (/sober-shopify/#/theme-settings/colors?id=anchor).
+  # Browsers never send the hash to the server, so send those visitors to the new page here.
+  - tag: script
+    content: |
+      (function () {
+        var m = location.hash.match(/^#\/([^?]*?)(?:\.md)?\/?(?:\?id=(.+))?$/);
+        if (!m) return;
+        var p = m[1];
+        if (p === '' || p === 'README') p = 'getting-started';
+        else if (p === 'theme-license') p = 'getting-started/theme-license';
+        else p = p.replace(/^update\//, 'updates/');
+        location.replace('/sober-shopify/' + p + '/' + (m[2] ? '#' + m[2] : ''));
+      })();
+hero:
+  tagline: Set up, customize, and run your Shopify store with Sober.
+  actions:
+    - text: Get started
+      link: ./getting-started/
+      icon: right-arrow
+      variant: primary
+    - text: Install Sober
+      link: ./getting-started/install-theme/
+      variant: minimal
+---
+
+import { Card, CardGrid, LinkCard } from '@astrojs/starlight/components';
+
+## Where to start
+
+<CardGrid>
+  <Card title="Install Sober" icon="rocket">
+    Add the theme to your store, import a demo preset, and install the recommended apps. [Install
+    theme guide →](./getting-started/install-theme/)
+  </Card>
+  <Card title="Theme settings" icon="setting">
+    Change colors, typography, buttons, cards, and cart behavior. [Colors guide
+    →](./theme-settings/colors/)
+  </Card>
+  <Card title="Header and footer" icon="list-format">
+    Set up the announcement bar, header, mega menu, and footer. [Header guide →](./header/header/)
+  </Card>
+  <Card title="Sections" icon="laptop">
+    Build pages with slideshows, collections, banners, and more. [Sections guide
+    →](./sections/slideshow/)
+  </Card>
+</CardGrid>
+
+## Need help?
+
+<CardGrid>
+  <LinkCard
+    title="Get support"
+    description="Open a ticket with the UIX Themes support team."
+    href="https://uix.ticksy.com/"
+  />
+  <LinkCard
+    title="Changelog"
+    description="See what changed in each Sober release."
+    href="./updates/changelog/"
+  />
+</CardGrid>

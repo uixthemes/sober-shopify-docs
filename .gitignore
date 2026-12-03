@@ -1,1 +1,25 @@
+# Node
+node_modules/
+.npm
+.pnpm-debug.log*
+
+# Astro
+.astro/
+dist/
+
+# Editor / OS
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# Env
+.env
+.env.local
+.env.*.local
+
+# AI
+CLAUDE.local.md
+
+# Local
 code-*

@@ -1,0 +1,38 @@
+/* Sober Shopify brand overrides. Starlight theme variables can be overridden here. */
+
+:root {
+  /* Example (commented until brand color is locked):
+  --sl-color-accent-low: #...;
+  --sl-color-accent: #...;
+  --sl-color-accent-high: #...;
+  */
+}
+
+/* Screenshots: subtle frame so white UI screenshots don't blend into the page. */
+.sl-markdown-content img {
+  border: 1px solid var(--sl-color-gray-5);
+  border-radius: 4px;
+}
+
+/*
+ * Center screenshots. `<img>` is a block (Starlight) and the zoom wrapper is
+ * full-width, so auto margins center it.
+ */
+.sl-markdown-content img {
+  margin-inline: auto;
+}
+
+/* An emphasized line directly after an image is used as a caption. */
+.sl-markdown-content p:has(> img + em) em {
+  display: block;
+  text-align: center;
+  font-size: var(--sl-text-sm);
+  color: var(--sl-color-gray-3);
+}
+
+/* Responsive video embeds. */
+.sl-markdown-content iframe[src*='youtube.com'] {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+}
