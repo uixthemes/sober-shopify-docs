@@ -77,8 +77,9 @@ Add the new release at the top of `src/content/docs/updates/changelog.md`, using
 
 ## Deploying
 
-- `./deploy.sh` builds and rsyncs `dist/` to the VPS (configure `SSH_TARGET` via `.env`).
-- `.github/workflows/deploy.yml` is manual (`workflow_dispatch`) until VPS secrets are configured.
+- Every push to `main` deploys to production via `.github/workflows/deploy.yml` (build, rsync to the VPS, Cloudflare purge). Run it by hand with `gh workflow run deploy.yml`.
+- The target folder is `SITE_DIR` at the top of the workflow. Secrets are shared at the `uixthemes` org level.
+- There's no local deploy script: deploy only through the workflow.
 
 ## Conventions
 
