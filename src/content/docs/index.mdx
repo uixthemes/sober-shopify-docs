@@ -3,6 +3,9 @@ title: Sober Shopify Documentation
 description: User documentation for the Sober Shopify theme by UIX Themes.
 template: splash
 head:
+  # Full <title> for the homepage; Starlight would otherwise repeat the site name.
+  - tag: title
+    content: Sober Shopify Theme Documentation | UIX Themes
   # The old Docsify site used hash URLs (/sober-shopify/#/theme-settings/colors?id=anchor).
   # Browsers never send the hash to the server, so send those visitors to the new page here.
   - tag: script
